@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.pptaddon.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MouseLockMixin",
+    "HandledScreenHideMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

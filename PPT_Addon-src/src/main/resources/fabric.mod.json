@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ppt-addon",
+  "version": "1.0.0",
+  "name": "PPT Addon",
+  "description": "PPT Spawner modules: PPT Order, PPT Cover Drop, PPT Spawner Protect",
+  "authors": ["THÀNH VỪA"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.pptaddon.addon.PPTAddon"
+    ]
+  },
+  "mixins": [
+    "ppt-addon.mixins.json"
+  ],
+  "depends": {
+    "meteor-client": "*",
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.21.x",
+    "java": ">=21"
+  },
+  "icon": "assets/pptaddon/icon.png"
+}
